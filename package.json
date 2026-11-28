@@ -1,0 +1,11 @@
+{
+  "name": "promo-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "prerender": [
+    {
+      "where": {
+        "and": [
+          { "href_matches": "/*" },
+          { "not": { "href_matches": "/logout" } },
+          { "not": { "href_matches": "/login" } },
+          { "not": { "href_matches": "/a/*" } },
+          { "not": { "href_matches": "/g/*" } },
+          { "not": { "href_matches": "/api/*" } },
+          { "not": { "selector_matches": "[target], [download]" } }
+        ]
+      },
+      "eagerness": "moderate"
+    }
+  ]
+}

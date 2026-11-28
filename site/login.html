@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sign in – Promo portal</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/login.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/login">Promo<span>portal</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="login-box">
+        <h1>Sign in</h1>
+        <p>Enter your password to see your promo numbers.</p>
+        <p class="error" id="login-error" role="alert" hidden>That password did not work. Please try again.</p>
+        <p class="error" id="login-setup" role="alert" hidden>Sign-in is not set up: the site cannot read APP_PASSWORDS. Check it in Cloudflare and redeploy.</p>
+        <form method="post" action="/login">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required autofocus>
+          <button class="btn" type="submit">Sign in</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

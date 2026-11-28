@@ -1,0 +1,15 @@
+# Local Cloudflare credentials for tools/backup_d1.py (never commit)
+.cloudflare-token
+.cloudflare-account
+.d1-database
+.dev.vars
+.wrangler/
+node_modules/
+
+# Database backups hold real names and numbers (never commit)
+backups/
+
+# Generated demo data for the local preview (run tools/make_demo_data.py)
+tools/demo_data.json
+
+__pycache__/
